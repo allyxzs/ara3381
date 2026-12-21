@@ -1,0 +1,33 @@
+{
+ "n": 3381,
+ "name": "Puzzles & Logic Pattern Finder",
+ "function": "spots the pattern in logic puzzles from three values and predicts a later term",
+ "palette": "#c084fc",
+ "layout": "ledger",
+ "port": 33810,
+ "defaults": [
+  9.0,
+  13.0,
+  21.0,
+  12.0
+ ],
+ "result": [
+  273.0,
+  4.0,
+  4.0,
+  6.0
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 28 h24 a10 10 0 1 1 12 0 h24 v24 a10 10 0 1 0 0 12 v28 H34Z\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"7\"/></svg>"
+}
